@@ -1,6 +1,6 @@
 ## Format
 
-As a <role>, in order to <goal>, I want to <action>.
+As a `<role>`, in order to `<goal>`, I want to `<action>`.
 
 please send all hate to @samdroid-apps if you prefer something else :tongue:
 
