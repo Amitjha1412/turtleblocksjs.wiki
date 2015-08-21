@@ -47,6 +47,9 @@ Karma itself doesn’t have a lot of functionality outside of running your tests
 
 [Blanket](https://github.com/alex-seville/blanket) and [Istanbul](https://github.com/gotwarlost/istanbul) are code coverage tools that can instrument your code and tell you just how much of your code your tests run through. We will be using the [grunt-blanket-mocha](https://github.com/ModelN/grunt-blanket-mocha) plugin, which uses Blanket.
 
+
+***
+
 This is the package.json I have been using
 ```javascript
 {
