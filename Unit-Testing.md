@@ -104,6 +104,6 @@ In order to be able to use karma from command line we need to install karma-cli,
 
 For configuring requirejs to work with karma we need to tweak the test-main.js file created automatically. The test-main.js can be found here [test-main](https://github.com/Amitjha1412/turtleblocksjs/blob/master/test/js/test-main.js).
 
-**We are now all set to write tests :D. **
+**We are now all set to write tests :D.** 
 
-**Don’t forget to have a .gitignore file that ensures our node_modules folder isn’t pushed into the repository! **
+**Don’t forget to have a .gitignore file that ensures our node_modules folder isn’t pushed into the repository!**
